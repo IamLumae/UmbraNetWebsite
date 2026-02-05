@@ -1,0 +1,165 @@
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Orbitron', sans-serif;
+    background-color: #000;
+}
+
+/* Topbar */
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 40px;
+    background-color: #000;
+    border-bottom: 1px solid #ff0000;
+    backdrop-filter: blur(5px);
+    background: rgba(0,0,0,0.7);
+}
+
+/* Logo */
+.logo img {
+    height: 20px;
+    width: auto;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-text {
+    color: white;
+    letter-spacing: 3px;
+}
+
+/* Navigation */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding-bottom: 6px;
+    transition: color 0.2 ease;
+}
+
+/* Underline */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background: #ff0000;
+
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.25s ease;
+}
+
+/* Hover */
+.nav-links a:hover::after {
+    transform: scaleX(1);
+}
+
+.nav-links a:hover {
+    color: #ff0000;
+}
+
+.nav-links a.active::after {
+    transform: scaleX(1);
+}
+
+/* Game Info */
+.hero {
+    padding: 80px 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    color: white;
+}
+
+.game-title {
+    font-size: 50px;
+    letter-spacing: 5px;
+    line-height: 1.05;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.game-title span {
+    color: #ff0000;
+}
+
+.game-subtitle {
+    font-size: 16px;
+    opacity: 0.8;
+    letter-spacing: 1px;
+    margin-bottom: 28px;
+}
+
+/* Buttons */
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.btn:hover {
+    transform: translateY()
+}
+
+.btn.primary {
+    background: #012ba8;
+    color: #ffffff;
+    font-weight: 700;
+
+    transition: 
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.15s ease,
+    box-shadow 0.25 ease,
+}
+
+.btn.primary:hover {
+    color: #ff0000;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 0, 0, 0.35);
+}
+
+.btn.ghost {
+    border: 1px solid #ff0000;
+    color: white;
+    opacity: 0.9;
+}
+
+.btn.ghost:hover {
+    opacity: 1;
+}
