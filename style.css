@@ -56,7 +56,7 @@ body {
     letter-spacing: 2px;
     text-transform: uppercase;
     padding-bottom: 6px;
-    transition: color 0.2 ease;
+    transition: color 0.2s ease;
 }
 
 /* Underline */
@@ -133,7 +133,7 @@ body {
 }
 
 .btn:hover {
-    transform: translateY()
+    transform: translateY(-2px);
 }
 
 .btn.primary {
@@ -141,11 +141,11 @@ body {
     color: #ffffff;
     font-weight: 700;
 
-    transition: 
-    background 0.25s ease,
-    color 0.25s ease,
-    transform 0.15s ease,
-    box-shadow 0.25 ease,
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        transform 0.15s ease,
+        box-shadow 0.25s ease;
 }
 
 .btn.primary:hover {
